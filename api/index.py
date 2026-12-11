@@ -9,6 +9,10 @@ import os
 load_dotenv()
 
 db_url = os.getenv("DATABASE_URL")
+if db_url.startswith("postgres://"):
+    db_url = db_url.replace("postgres://", "postgresql+psycopg://", 1)
+elif db_url.startswith("postgresql://"):
+    db_url = db_url.replace("postgresql://", "postgresql+psycopg://", 1)
 
 engine = sqlalchemy.create_engine(db_url, poolclass=NullPool, isolation_level="SERIALIZABLE", echo=False)
 app = Flask(__name__)
