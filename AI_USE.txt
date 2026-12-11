@@ -11,3 +11,4 @@ Setting up UI elements like buttons that interface with my react functions
 Other:
 Setting up Vercel file structure
 Setting up gitignore
+Debug an issue with Vercels drivers for postgres/psycopg
