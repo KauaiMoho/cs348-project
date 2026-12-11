@@ -1,0 +1,13 @@
+Backend:
+Researching sqlalchemy function documentation
+Making sample data script seed.py
+Researching correct HTTP error codes
+Reviewing proposed database structure
+
+Frontend:
+Figuring out react request api syntax
+Setting up UI elements like buttons that interface with my react functions
+
+Other:
+Setting up Vercel file structure
+Setting up gitignore
