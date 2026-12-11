@@ -1,4 +1,4 @@
-A Flask + SQLAlchemy (SQLite) REST API for reserving compute node cores across projects.
+A Flask + SQLAlchemy REST API for reserving compute node cores across projects.
 
 Features:
 
